@@ -1,0 +1,34 @@
+.calendar {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--white);
+      border-radius: 0.75rem;
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-md);
+}
+
+.header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+      border-bottom: 1px solid var(--gray-200);
+}
+
+.headerTitle {
+      font-size: 1.25rem;
+      font-weight: 700;
+}
+
+.headerNav button {
+      padding: 0.5rem;
+      border-radius: 9999px;
+      border: none;
+      background: none;
+      cursor: pointer;
+}
+
+.headerNav button:hover {
+      background-color: var(--gray-200);
+}

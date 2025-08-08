@@ -1,0 +1,19 @@
+.appContainer {
+  display: flex;
+  height: 100vh;
+}
+.mainContent {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+}
+
+@media (max-width: 768px) {
+  .appContainer {
+    flex-direction: column;
+    height: auto;
+  }
+  .mainContent {
+    padding: 1rem;
+  }
+}

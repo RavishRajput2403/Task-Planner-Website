@@ -1,0 +1,33 @@
+.monthGrid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      grid-template-rows: auto repeat(6, 1fr);
+      height: 100%;
+      border-top: 1px solid var(--gray-200);
+}
+
+.weekdayHeader {
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.75rem;
+      padding: 0.75rem 0;
+      color: var(--gray-500);
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--gray-200);
+}
+
+.dayCellWrapper {
+      position: relative;
+      border-bottom: 1px solid var(--gray-200);
+      border-right: 1px solid var(--gray-200);
+      transition: background-color 0.2s ease;
+}
+
+.dayCellWrapper:nth-child(7n) {
+      border-right: none;
+}
+
+.dayCellWrapper:hover {
+      background-color: #eff6ff;
+}
